@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<title>Periodismo — Google Sites compatible</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<style>
+  :root{--ink:#0f172a; --muted:#475569; --line:#e5e7eb; --navw:260px}
+  *{box-sizing:border-box}
+  body{margin:0; font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; color:var(--ink); line-height:1.5; background:#fff}
+  .wrap{display:flex; min-height:100vh}
+  nav{width:var(--navw); border-right:1px solid var(--line); padding:14px; position:sticky; top:0; align-self:flex-start; height:100vh; overflow:auto; background:#fff}
+  main{flex:1; padding:18px}
+  .brand{font-weight:800}
+  .sub{color:var(--muted); font-size:13px; margin:4px 0 10px}
+  .menu a{display:block; padding:8px 10px; margin:5px 0; border:1px solid var(--line); border-radius:8px; text-decoration:none; color:inherit}
+  .menu a:hover{background:#f3f4f6}
+  section{border:1px solid var(--line); border-radius:12px; padding:14px; margin:0 0 14px 0; background:#fff}
+  h2{margin:0 0 8px 0; font-size:20px}
+  p,li{font-size:15px}
+  ul{margin:6px 0 8px 22px}
+  table{width:100%; border-collapse:collapse; margin:6px 0 8px}
+  th,td{border:1px solid var(--line); padding:8px; text-align:left; vertical-align:top}
+  th{background:#f8fafc}
+  .note{color:var(--muted); font-size:13px}
+  @media(max-width:1024px){.wrap{flex-direction:column} nav{width:auto; height:auto; border-right:none; border-bottom:1px solid var(--line)}}
+  @media print{nav{display:none} main{padding:0} section{page-break-inside:avoid; border:none; border-radius:0; margin:0 0 12px}}
+  /* Ayuda visual al llegar con #hash */
+  :target{outline:2px solid #1d4ed8; outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <nav aria-label="Menú">
+    <div class="brand">Informe preliminar</div>
+    <div class="sub">Menú vertical • enlaces por #</div>
+    <div class="menu">
+      <a href="#proceso">1. Proceso periodístico</a>
+      <a href="#cadena">2. Cadena de valor</a>
+      <a href="#rasgos">3. Rasgos y matices</a>
+      <a href="#fuentes">4. Fuentes & Ética</a>
+      <a href="#comparativo">5. Filtraciones (comparativo)</a>
+      <a href="#protocolo">6. Filtraciones: protocolo</a>
+      <a href="#triangulo">7. Triángulo de actores</a>
+      <a href="#vacunas">8. “Vacunas” del sistema</a>
+      <a href="#creditos">9. Créditos</a>
+    </div>
+    <p class="note" style="margin-top:10px">Compatible con Google Sites: sin JS ni formularios.</p>
+  </nav>
+  <main>
+    <section id="proceso"><h2>1) Proceso periodístico</h2><ul><li><strong>Búsqueda y criterios</strong>: relevancia, novedad, impacto.</li><li><strong>Investigación y acopio</strong>: fuentes, documentos, metadatos; trazabilidad.</li><li><strong>Contraste y verificación</strong>: corroboración independiente; réplica.</li><li><strong>Síntesis y publicación</strong>: claridad, precisión, contexto.</li><li><strong>Seguimiento y corrección</strong>: rectificar con la misma prominencia.</li></ul></section>
+    <section id="cadena"><h2>2) Cadena de valor</h2><p><strong>Entradas</strong>: hechos, documentos, fuentes, contexto.</p><p><strong>Proceso</strong>: investigar · contrastar · verificar · editar.</p><p><strong>Salidas</strong>: notas, reportajes, visualizaciones, correcciones.</p><p class="note"><strong>Tensiones</strong>: velocidad, rating, propaganda, sesgos, economía.</p></section>
+    <section id="rasgos"><h2>3) Rasgos y matices</h2><ul><li><strong>Veracidad</strong> vs. prisa.</li><li><strong>Objetividad</strong> = transparencia de método.</li><li><strong>Actualidad</strong>: relevancia &gt; inmediatez.</li><li><strong>Claridad</strong> y <strong>Concisión</strong>.</li><li><strong>Interés social/humano</strong>.</li></ul></section>
+    <section id="fuentes"><h2>4) Fuentes & Ética</h2><p><strong>Reales</strong>, <strong>Ficticias</strong>, <strong>Sesgadas</strong> (declarar límites).</p><p><strong>Operativo</strong>: independencia, veracidad, pluralidad, respeto; corrección de errores; explicar verificación.</p><p><strong>Checklist</strong>: interés público, corroboración múltiple, réplica, conflictos declarados.</p></section>
+    <section id="comparativo"><h2>5) Filtraciones — Comparativo</h2><table><thead><tr><th>Dimensión</th><th>Legítima</th><th>Mercenaria</th><th>Protocolizada</th></tr></thead><tbody><tr><td>Intención</td><td>Interés público</td><td>Ganancia/propaganda</td><td>Criterios publicados</td></tr><tr><td>Verificación</td><td>Documental y técnica</td><td>Débil o nula</td><td>Peritaje + cadena</td></tr><tr><td>Transparencia</td><td>Método explicado</td><td>Opaca</td><td>Protocolo público</td></tr><tr><td>Daño</td><td>Evaluado/minimizado</td><td>Alto</td><td>Evaluación ex-ante</td></tr><tr><td>Marco legal</td><td>Protección a denunciantes</td><td>Posibles delitos</td><td>Asesoría y cumplimiento</td></tr></tbody></table></section>
+    <section id="protocolo"><h2>6) Filtraciones — Protocolo</h2><ul><li><strong>Legítimas</strong>: evidencia, protección, cadena de custodia, peritajes.</li><li><strong>Mercenarias</strong>: venta selectiva, sin verificación.</li><li><strong>Pasos</strong>: evaluar interés/daño; verificación técnica; contexto; publicación proporcional; rectificación.</li></ul></section>
+    <section id="triangulo"><h2>7) Triángulo de actores</h2><p>Periodista ? Patrón/Mecenas ? Público. En su cruce (incentivos + psicología de audiencia) germina la fake news cuando la información se trata como mercancía emocional.</p></section>
+    <section id="vacunas"><h2>8) “Vacunas” para sanear el sistema</h2><ul><li>Unidad de verificación; protocolos públicos; sello de transparencia.</li><li>Protección a denunciantes; sanciones a filtraciones mercenarias; alfabetización mediática.</li><li>Tecnología: anti-deepfake, metadatos, canales cifrados.</li></ul></section>
+    <section id="creditos"><h2>9) Créditos & notas</h2><p class="note">Hecho para Google Sites: sin JS y sin formularios. Imprime todo por defecto.</p></section>
+  </main>
+</div>
+</body>
+</html>
